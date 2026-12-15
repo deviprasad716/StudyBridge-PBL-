@@ -1,0 +1,6 @@
+{
+  "name": "StudyBridge",
+  "description": "Bridge the Gap. Share the Knowledge. Student notes exchange, discovery, and academic resource verification platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
